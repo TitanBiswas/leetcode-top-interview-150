@@ -6,7 +6,7 @@ Profile: [leetcode.com/u/TitanBiswas](https://leetcode.com/u/TitanBiswas/)
 
 ## Progress
 
-**18 / 150** solved
+**28 / 150** solved
 
 ## Array / String
 
@@ -22,3 +22,18 @@ Profile: [leetcode.com/u/TitanBiswas](https://leetcode.com/u/TitanBiswas/)
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](array-string/0042-trapping-rain-water.py) | O(n) | O(1) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [Python](array-string/0013-roman-to-integer.py) | O(n) | O(1) |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | [Python](array-string/0012-integer-to-roman.py) | O(1) | O(1) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [Python](array-string/0058-length-of-last-word.py) | O(n) | O(1) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Python](array-string/0014-longest-common-prefix.py) | O(S) | O(1) |
+| 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | [Python](array-string/0151-reverse-words-in-a-string.py) | O(n) | O(n) |
+| 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [Python](array-string/0006-zigzag-conversion.py) | O(n) | O(n) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Python](array-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | O(n * m) | O(m) |
+| 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | [Python](array-string/0068-text-justification.py) | O(total characters) | O(maxWidth) per line |
+
+## Two Pointers
+
+| # | Problem | Difficulty | Solution | Time | Space |
+|---|---|---|---|---|---|
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [Python](two-pointers/0125-valid-palindrome.py) | O(n) | O(1) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Python](two-pointers/0392-is-subsequence.py) | O(len(t)) | O(1) |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [Python](two-pointers/0167-two-sum-ii-input-array-is-sorted.py) | O(n) | O(1) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Python](two-pointers/0011-container-with-most-water.py) | O(n) | O(1) |
