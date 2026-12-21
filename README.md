@@ -6,7 +6,7 @@ Profile: [leetcode.com/u/TitanBiswas](https://leetcode.com/u/TitanBiswas/)
 
 ## Progress
 
-**28 / 150** solved
+**38 / 150** solved
 
 ## Array / String
 
@@ -37,3 +37,23 @@ Profile: [leetcode.com/u/TitanBiswas](https://leetcode.com/u/TitanBiswas/)
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Python](two-pointers/0392-is-subsequence.py) | O(len(t)) | O(1) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [Python](two-pointers/0167-two-sum-ii-input-array-is-sorted.py) | O(n) | O(1) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Python](two-pointers/0011-container-with-most-water.py) | O(n) | O(1) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [Python](two-pointers/0015-3sum.py) | O(n^2) | O(1) extra (output excluded) |
+
+## Sliding Window
+
+| # | Problem | Difficulty | Solution | Time | Space |
+|---|---|---|---|---|---|
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | [Python](sliding-window/0209-minimum-size-subarray-sum.py) | O(n) | O(1) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Python](sliding-window/0003-longest-substring-without-repeating-characters.py) | O(n) | O(min(n, alphabet)) |
+| 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | [Python](sliding-window/0030-substring-with-concatenation-of-all-words.py) | O(n * wordLength) | O(number of words) |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | [Python](sliding-window/0076-minimum-window-substring.py) | O(len(s) + len(t)) | O(alphabet) |
+
+## Matrix
+
+| # | Problem | Difficulty | Solution | Time | Space |
+|---|---|---|---|---|---|
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [Python](matrix/0036-valid-sudoku.py) | O(81) = O(1) | O(81) = O(1) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | [Python](matrix/0054-spiral-matrix.py) | O(m * n) | O(1) extra (output excluded) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | [Python](matrix/0048-rotate-image.py) | O(n^2) | O(1) |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | [Python](matrix/0073-set-matrix-zeroes.py) | O(m * n) | O(1) |
+| 289 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | [Python](matrix/0289-game-of-life.py) | O(m * n) | O(1) |
